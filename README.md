@@ -1,4 +1,4 @@
-# Lab 8 – Parking Lot Occupancy Counter
+# Lab 8 – Parking Lot Occupancy Counter FSM
 
 **Course:** ECE 2300L – Digital Logic Design Laboratory
 **Board:** Nexys A7-100T
