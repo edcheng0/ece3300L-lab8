@@ -55,4 +55,4 @@ Two debounced pushbuttons (BTNL = a, BTNR = b) act as the sensors, and the car c
 
 **Demo video:**
 
-[![Demo Video](screenshots/part3_demo_thumbnail.png)](PASTE_VIDEO_LINK_HERE)
+[![Demo Video](screenshots/part3_demo_thumbnail.png)](https://github.com/user-attachments/assets/80cc0874-9002-4cb1-be06-3f2f47e67443)
